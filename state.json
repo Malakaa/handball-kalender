@@ -35,9 +35,9 @@
   "stamp": "20261108T220041Z"
  },
  "9559366": {
-  "seq": 0,
-  "sig": "{\"allday\": false, \"description\": \"\", \"end\": \"20261114T134500Z\", \"location\": \"Sporthalle im Benckiser Park, Habermehlstraße 4, 75172 Pforzheim\", \"start\": \"20261114T121500Z\", \"summary\": \"TB Pforzheim 2 vs. BG Mühlacker\", \"uid\": \"9559366\"}",
-  "stamp": "20261023T085023Z"
+  "seq": 1,
+  "sig": "{\"allday\": false, \"description\": \"Ergebnis: 12:27\", \"end\": \"20261114T134500Z\", \"location\": \"Sporthalle im Benckiser Park, Habermehlstraße 4, 75172 Pforzheim\", \"start\": \"20261114T121500Z\", \"summary\": \"TB Pforzheim 2 vs. BG Mühlacker\", \"uid\": \"9559366\"}",
+  "stamp": "20261114T175839Z"
  },
  "9559386": {
   "seq": 0,
