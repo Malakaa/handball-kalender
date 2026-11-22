@@ -20,9 +20,9 @@
   "stamp": "20261023T085023Z"
  },
  "9559291": {
-  "seq": 0,
-  "sig": "{\"allday\": false, \"description\": \"\", \"end\": \"20261122T133000Z\", \"location\": \"Sporthalle im Benckiser Park, Habermehlstraße 4, 75172 Pforzheim\", \"start\": \"20261122T120000Z\", \"summary\": \"TB Pforzheim 2 vs. TSV Weissach\", \"uid\": \"9559291\"}",
-  "stamp": "20261023T085023Z"
+  "seq": 1,
+  "sig": "{\"allday\": false, \"description\": \"Ergebnis: 14:13\", \"end\": \"20261122T133000Z\", \"location\": \"Sporthalle im Benckiser Park, Habermehlstraße 4, 75172 Pforzheim\", \"start\": \"20261122T120000Z\", \"summary\": \"TB Pforzheim 2 vs. TSV Weissach\", \"uid\": \"9559291\"}",
+  "stamp": "20261122T193502Z"
  },
  "9559316": {
   "seq": 0,
