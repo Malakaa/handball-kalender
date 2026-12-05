@@ -75,8 +75,8 @@
   "stamp": "20261023T085023Z"
  },
  "9559591": {
-  "seq": 0,
-  "sig": "{\"allday\": false, \"description\": \"\", \"end\": \"20261205T143000Z\", \"location\": \"Lindachhalle Mühlacker, Ascherstraße, 75417 Mühlacker\", \"start\": \"20261205T130000Z\", \"summary\": \"BG Mühlacker vs. TB Pforzheim 2\", \"uid\": \"9559591\"}",
-  "stamp": "20261023T085023Z"
+  "seq": 1,
+  "sig": "{\"allday\": false, \"description\": \"Ergebnis: 27:11\", \"end\": \"20261205T143000Z\", \"location\": \"Lindachhalle Mühlacker, Ascherstraße, 75417 Mühlacker\", \"start\": \"20261205T130000Z\", \"summary\": \"BG Mühlacker vs. TB Pforzheim 2\", \"uid\": \"9559591\"}",
+  "stamp": "20261205T202650Z"
  }
 }
