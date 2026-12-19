@@ -40,9 +40,9 @@
   "stamp": "20261114T175839Z"
  },
  "9559386": {
-  "seq": 0,
-  "sig": "{\"allday\": false, \"description\": \"\", \"end\": \"20261219T103000Z\", \"location\": \"Konrad-Adenauer-Sporthalle, Kaulbachstraße 32, 75181 Pforzheim\", \"start\": \"20261219T090000Z\", \"summary\": \"TB Pforzheim 2 vs. SG HCL 2\", \"uid\": \"9559386\"}",
-  "stamp": "20261023T085023Z"
+  "seq": 1,
+  "sig": "{\"allday\": false, \"description\": \"Ergebnis: 17:27\", \"end\": \"20261219T103000Z\", \"location\": \"Konrad-Adenauer-Sporthalle, Kaulbachstraße 32, 75181 Pforzheim\", \"start\": \"20261219T090000Z\", \"summary\": \"TB Pforzheim 2 vs. SG HCL 2\", \"uid\": \"9559386\"}",
+  "stamp": "20261219T115905Z"
  },
  "9559416": {
   "seq": 0,
